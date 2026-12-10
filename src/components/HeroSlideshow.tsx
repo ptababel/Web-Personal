@@ -112,7 +112,7 @@ export function HeroSlideshow() {
                   onError={() =>
                     setImageErrors((prev) => ({ ...prev, [slide.id]: true }))
                   }
-                  className="h-full w-full object-cover object-center"
+                  className={`h-full w-full object-cover ${slide.imagePosition ?? 'object-center'}`}
                 />
               ) : (
                 <div className="h-full w-full bg-gradient-to-br from-[#0F172A] via-[#1B2538] to-[#111317]" />

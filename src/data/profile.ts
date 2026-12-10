@@ -6,6 +6,7 @@ export interface HeroSlide {
   subheadline: string;
   image: string;
   imageAlt: string;
+  imagePosition?: string;
   primaryCtaLabel: string;
   primaryCtaHref: string;
   secondaryCtaLabel: string;
@@ -81,8 +82,9 @@ export const HERO_SLIDES: HeroSlide[] = [
     headline: 'Engineering Mindset, Beyond Boundaries.',
     subheadline:
       'Bringing aerospace manufacturing discipline, configuration precision, and continuous improvement into public service infrastructure.',
-    image: '/src/assets/images/hero_engineering_portrait_1796887360764.jpg',
-    imageAlt: 'Aerospace manufacturing engineering workspace inside an aircraft assembly hangar',
+    image: '/assets/aistudio/WhatsApp_Image_2026-12-10_at_15.43.46_a43c72d3.jpeg',
+    imageAlt:
+      'Ramadhana Kurnia presenting the Knowledge Sharing Program Improvement Series in a conference room',
     primaryCtaLabel: 'Explore My Journey',
     primaryCtaHref: '#experience',
     secondaryCtaLabel: 'View My Portfolio',
@@ -95,8 +97,9 @@ export const HERO_SLIDES: HeroSlide[] = [
     headline: 'Leadership Is About Creating Impact.',
     subheadline:
       'From General Manager of Waterbike ITS and LKMM Coordinator to cross-functional collaboration with Airbus Defence and Space.',
-    image: '/src/assets/images/hero_leadership_summit_1796887363741.jpg',
-    imageAlt: 'Collaborative engineering and leadership briefing around technical plans',
+    image: '/assets/aistudio/WhatsApp_Image_2026-12-10_at_15.41.35_286fe19d.jpeg',
+    imageAlt:
+      'Ramadhana Kurnia with engineering and DEFEND ID leadership colleagues in an executive briefing room',
     primaryCtaLabel: 'Explore Leadership Roles',
     primaryCtaHref: '#experience',
     secondaryCtaLabel: 'View My Portfolio',
@@ -109,8 +112,10 @@ export const HERO_SLIDES: HeroSlide[] = [
     headline: 'From Industry to Public Service.',
     subheadline:
       'Serving as Civil Servant (PNS) – Facilities and Infrastructure Technician, uniting Six Sigma & ISO standards with civic dedication.',
-    image: '/src/assets/images/hero_public_service_1796887362089.jpg',
-    imageAlt: 'Modern architectural civic courthouse hall in warm morning light',
+    image: '/assets/aistudio/WhatsApp_Image_2026-12-10_at_15.45.44_01057a6f.jpeg',
+    imageAlt:
+      'Ramadhana Kurnia receiving a Mahkamah Agung Republik Indonesia certificate during a public service ceremony',
+    imagePosition: 'object-[center_20%]',
     primaryCtaLabel: 'Public Service Role',
     primaryCtaHref: '#experience',
     secondaryCtaLabel: 'Explore My Journey',
