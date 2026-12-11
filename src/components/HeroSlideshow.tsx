@@ -159,6 +159,9 @@ export function HeroSlideshow() {
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <a
                   href={currentSlide.primaryCtaHref}
+                  {...(currentSlide.primaryCtaHref.startsWith('http')
+                    ? { target: '_blank', rel: 'noopener noreferrer' }
+                    : {})}
                   className="inline-flex min-h-[48px] items-center gap-2 rounded-lg bg-[#2563EB] px-6 py-3 text-base font-semibold text-white whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#1D4ED8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0F172A]"
                 >
                   <span>{currentSlide.primaryCtaLabel}</span>
@@ -167,6 +170,9 @@ export function HeroSlideshow() {
 
                 <a
                   href={currentSlide.secondaryCtaHref}
+                  {...(currentSlide.secondaryCtaHref.startsWith('http')
+                    ? { target: '_blank', rel: 'noopener noreferrer' }
+                    : {})}
                   className="inline-flex min-h-[48px] items-center gap-2 rounded-lg border border-white/25 bg-white/10 px-6 py-3 text-base font-semibold text-white whitespace-nowrap shrink-0 backdrop-blur-sm transition-colors duration-150 hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white"
                 >
                   <span>{currentSlide.secondaryCtaLabel}</span>

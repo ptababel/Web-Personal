@@ -25,7 +25,7 @@ export interface ContactChannel {
 export const PROFILE_DATA = {
   fullName: 'Ramadhana Kurnia Putra Wijayanto',
   shortName: 'Ramadhana Kurnia',
-  nickname: 'Dhana',
+  nickname: 'Rama/Dhana',
   roleHeadline:
     'Civil Servant (PNS) – Facilities and Infrastructure Technician · Pengadilan Tinggi Agama Kepulauan Bangka Belitung',
   organization:
@@ -124,16 +124,17 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     id: 'slide-learning',
     indexLabel: '04 / 04',
-    kicker: 'Engineering, Design & Web Craft',
+    kicker: 'State Asset Management, Inventory & Financial Reporting',
     headline: 'Always Learning. Always Evolving.',
     subheadline:
-      'Bridging CATIA V5, AutoCAD, and SAP with HTML, JavaScript, SEO, CorelDRAW, and Adobe Photoshop.',
-    image: '/src/assets/images/hero_continuous_learning_1796887362075.jpg',
-    imageAlt: 'Minimalist technical desk with laptop and engineering sketchbook',
+      'Ensuring accurate state asset records, transparent inventory management, and reliable financial reporting through structured public administration.',
+    image: '/assets/aistudio/Bright_Conference_Room_Presentation_c39219b9.png',
+    imageAlt:
+      'Ramadhana Kurnia presenting a digital workflow diagram in batik during a conference room briefing',
     primaryCtaLabel: 'View My Portfolio',
     primaryCtaHref: '#portfolio',
-    secondaryCtaLabel: 'Contact Dhana',
-    secondaryCtaHref: '#contact',
+    secondaryCtaLabel: 'Contact Me',
+    secondaryCtaHref: 'https://wa.me/6281320137262',
   },
 ];
 
