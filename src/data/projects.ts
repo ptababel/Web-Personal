@@ -82,7 +82,9 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       '1st Place — Innovation Award, Efficiency Category (2020)',
       'Standardized Process Improvement Documentation',
     ],
-    imageAlt: 'Continuous improvement and efficiency systems diagram',
+    image: '/assets/aistudio/juara_1inovasi_5ec0bcaa.jfif',
+    imageAlt:
+      'Ramadhana Kurnia and team receiving 1st Place Innovation Award 2020 Efficiency Category plaque at PT Dirgantara Indonesia',
     coverVariant: 'digital',
     isTemplatePlaceholder: false,
   },
@@ -105,7 +107,9 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       'Site Engineering at Bridgestone, Denso & Toyota Plants',
       'MEP Engineering Documentation & Cost Estimates',
     ],
-    imageAlt: 'Industrial MEP engineering blueprint and facility infrastructure layout',
+    image: '/assets/aistudio/Framed_Safety_Award_at_Construction_Site_ef05a3b5.png',
+    imageAlt:
+      'Piagam Penghargaan Evaluasi K3 & 5R Terbaik PT Sarana Utama Adimandiri for Project Supernova (February 2018)',
     coverVariant: 'public-service',
     isTemplatePlaceholder: false,
   },

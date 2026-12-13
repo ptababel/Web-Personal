@@ -88,7 +88,7 @@ export function PortfolioSection() {
                 key={project.id}
                 className="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white transition-colors duration-150 hover:border-slate-300"
               >
-                <div className="aspect-[4/3] w-full overflow-hidden bg-[#0F172A]">
+                <div className="aspect-[3/2] w-full overflow-hidden bg-[#0F172A]">
                   <ProjectCoverVisual project={project} />
                 </div>
 
