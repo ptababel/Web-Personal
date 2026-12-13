@@ -25,6 +25,8 @@ export interface PortfolioProject {
   deliverables: string[];
   image?: string;
   imageAlt: string;
+  imagePosition?: string;
+  imageFit?: 'cover' | 'contain';
   coverVariant: ProjectCoverVariant;
   isTemplatePlaceholder: boolean;
 }
@@ -58,8 +60,10 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       'K-FX/I-FX Pylon Assembly Engineering Coordination',
       'Airbus Defence & Space Collaboration (Team Agreement 3)',
     ],
-    image: '/src/assets/images/project_aerospace_workflow_1796887363884.jpg',
-    imageAlt: 'Precision aircraft wing assembly tooling inside modern aerospace manufacturing hangar',
+    image: '/assets/aistudio/kfx_cef645aa.JPG',
+    imageAlt:
+      'Ramadhana Kurnia with the Design Center Indonesia (DCI) Program KFX/IFX engineering team',
+    imagePosition: 'object-[center_72%]',
     coverVariant: 'aerospace',
     isTemplatePlaceholder: false,
   },
@@ -156,7 +160,10 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       '3rd Place — Surabaya Web & Blog Design Competition (2014)',
       'Visual Editorial Layouts & Digital Publications',
     ],
-    imageAlt: 'Typographic grid and digital SEO publishing schematic',
+    image: '/assets/aistudio/eptsp_d74d31a9.JPG',
+    imageAlt:
+      'E-PTSP Pengadilan Tinggi Agama Kepulauan Bangka Belitung integrated virtual service portal web interface',
+    imageFit: 'contain',
     coverVariant: 'creative',
     isTemplatePlaceholder: false,
   },
@@ -179,7 +186,10 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       'Schema.org Person Structured Data',
       'Editorial Design System',
     ],
-    imageAlt: 'Personal digital monograph interface schematic',
+    image: '/assets/aistudio/link_6dd8e72a.JPG',
+    imageAlt:
+      'Ramadhana Kurnia LinkedIn Verified Service Provider consulting and business growth banner',
+    imageFit: 'contain',
     coverVariant: 'personal',
     isTemplatePlaceholder: false,
   },

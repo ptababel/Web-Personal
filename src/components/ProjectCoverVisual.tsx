@@ -102,6 +102,11 @@ export function ProjectCoverVisual({ project, priority = false }: ProjectCoverVi
   const [imgFailed, setImgFailed] = useState(false);
 
   if (project.image && !imgFailed) {
+    const fitClass =
+      project.imageFit === 'contain'
+        ? 'object-contain'
+        : `object-cover ${project.imagePosition ?? 'object-center'}`;
+
     return (
       <img
         src={project.image}
@@ -109,7 +114,7 @@ export function ProjectCoverVisual({ project, priority = false }: ProjectCoverVi
         loading={priority ? 'eager' : 'lazy'}
         referrerPolicy="no-referrer"
         onError={() => setImgFailed(true)}
-        className="h-full w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03]"
+        className={`h-full w-full ${fitClass} transition-transform duration-300 ease-out group-hover:scale-[1.03]`}
       />
     );
   }
